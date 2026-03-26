@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/API-Guardian/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Guardian | Enterprise Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: { DEFAULT: '#1E3A8A', dark: '#162e6e' },
+              background: '#F5F7FA',
+              text: { dark: '#1F2937', light: '#6B7280' },
+              border: '#E5E7EB',
+              danger: '#991B1B',
+              success: '#065F46',
+              warning: '#92400E'
+            },
+            borderRadius: { none: '0px', sm: '2px', DEFAULT: '4px' }
+          }
+        }
+      }
+    </script>
+    <style type="text/tailwindcss">
+      @layer base {
+        body { @apply bg-background text-text-dark antialiased; }
+      }
+      @layer components {
+        .card { @apply bg-white border border-border p-5 rounded-none; }
+        .table-container { @apply w-full overflow-hidden bg-white border border-border rounded-none; }
+        .table-corp { @apply w-full border-collapse; }
+        .table-corp th { @apply text-left px-5 py-3 bg-gray-50 border-b border-border text-[11px] font-bold uppercase tracking-wider text-text-light; }
+        .table-corp td { @apply px-5 py-3 border-b border-border text-sm align-middle; }
+        .table-corp tr:hover td { @apply bg-gray-50/50; }
+        .btn { @apply px-4 py-2 rounded-none text-sm font-semibold transition-all duration-150 inline-flex items-center justify-center gap-2; }
+        .btn-primary { @apply bg-primary text-white hover:bg-primary-dark; }
+        .btn-secondary { @apply bg-white border border-border text-text-dark hover:bg-gray-50; }
+        .badge { @apply inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wide border; }
+        .badge-active { @apply bg-emerald-50 text-success border-success/20; }
+        .badge-warning { @apply bg-amber-50 text-warning border-warning/20; }
+        .badge-danger { @apply bg-red-50 text-danger border-danger/20; }
+        .nav-item { @apply flex items-center gap-3 px-4 py-3 text-sm font-medium transition-colors mb-1 rounded-none; }
+        .nav-item-active { @apply bg-primary/10 text-primary border-r-4 border-primary; }
+        .nav-item-inactive { @apply text-text-light hover:text-text-dark hover:bg-gray-100; }
+        .view-fade { animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      }
+      * { border-radius: 0px !important; }
+    </style>
+    <script type="module" crossorigin src="/API-Guardian/assets/index-BwJDu8Om.js"></script>
+    <link rel="stylesheet" crossorigin href="/API-Guardian/assets/index-x1XGuNl0.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+
