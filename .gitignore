@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+target/
+dist/
+apache-maven-3.9.9/
+maven.zip
+*.log
+*.zip
+*.jar
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
